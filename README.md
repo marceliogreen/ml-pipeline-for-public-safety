@@ -144,9 +144,8 @@ MIT License — see LICENSE file for details.
 If you use this code in your research, please cite:
 
 ```bibtex
-@software{rtcc_pipeline,
+@software{public_safety_pipeline,
   title={ML Pipeline for Public Safety Analytics},
-  author={Green, Marcelo},
   year={2025},
   url={https://github.com/marcelinho/ml-pipeline-for-public-safety}
 }
@@ -154,4 +153,4 @@ If you use this code in your research, please cite:
 
 ## Acknowledgments
 
-Built for research at Yale University. Uses data from FBI, BJS, and ICPSR.
+Uses data from FBI, BJS, and ICPSR.
